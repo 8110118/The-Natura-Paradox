@@ -679,6 +679,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::nioraPersist
   hasMask: 0
+  hasPlayedRoomIntro: 0
+  hasPlayedAisleIntro: 0
   maskedAnimatorController: {fileID: 22100000, guid: 0c23babaf9fff3644affb18136236dc2, type: 2}
   oxygenCollected: 0
   targetOxygen: 4
@@ -1433,22 +1435,22 @@ MonoBehaviour:
     sentence: Oh iya, aku hampir saja lupa.
     autoDuration: 0
   - speakerName: Radio
-    sentence: "Niora, The Natura, bzzt\u2026 aku harap kamu lagi mendengarkanku sekarang."
+    sentence: "Niora, Si Natura, bzzt\u2026 aku harap telingamu tidak jauh dari sini."
     autoDuration: 0
   - speakerName: Radio
-    sentence: Jadi, bisakah besok kau antarkan pasokan oksigen ke tempatku di Apartemen Sektor Ome-2?
+    sentence: Jadi, bisakah besok kau antarkan pasokan oksigen ke tempatku di Apartemen Sektor Ome-2? Sekaligus ke penghuni lain juga.
     autoDuration: 0
   - speakerName: Radio
     sentence: "Sepertinya pasokan oksigen di sini bzzzt\u2026 sudah menipis."
     autoDuration: 0
   - speakerName: Radio
-    sentence: "Aku harap kau bisa mengantarnya, kalau tidak bisa-bisa maka bakal semakin banyak persaingan untuk bzzt\u2026 lomba teori konspirasi itu."
+    sentence: "Aku harap kau bisa mengantarnya, kalau tidak bisa-bisa bakal semakin ketat persaingan untuk bzzt\u2026 lomba teori konspirasi itu."
     autoDuration: 0
   - speakerName: Radio
     sentence: "Terima kasih bzzt\u2026."
     autoDuration: 0
   - speakerName: Niora
-    sentence: Iya-ya aku dengar ucapanmu, Yolka.
+    sentence: Iya-ya aku dengar kamu, Yolka.
     autoDuration: 0
   - speakerName: Niora
     sentence: Ah ya ampun, bisa-bisanya suara radio ini rusak lagi.
@@ -1457,10 +1459,10 @@ MonoBehaviour:
     sentence: Mungkin aku akan sekalian bawa radio ini padanya nanti.
     autoDuration: 0
   - speakerName: Niora
-    sentence: Senjanya sudah tiba, sepertinya oksigennya sudah terkumpul di atas sana.
+    sentence: Kayaknya sudah mau malam, pasti oksigennya sudah terkumpul di atas sana
     autoDuration: 0
   - speakerName: Niora
-    sentence: Baiklah, aku ambil masker dulu lalu ke atas sana.
+    sentence: Kalau gitu, aku ambil masker dulu lalu ke sana.
     autoDuration: 0
   outroRoomDialogue:
   - speakerName: Niora
@@ -1470,10 +1472,10 @@ MonoBehaviour:
     sentence: "Cepat atau lambat ya\u2026"
     autoDuration: 0
   - speakerName: Niora
-    sentence: Yang kubisa lakukan sekarang hanyalah terus menyelamatkan orang-orang.
+    sentence: Sembari menunggu, yang kubisa lakukan sekarang hanyalah terus menyelamatkan orang-orang.
     autoDuration: 0
   - speakerName: Niora
-    sentence: "Dan ya\u2026 Ikutan lomba konspirasi itu. Cukup menarik juga konsepnya..."
+    sentence: Dan lomba konspirasi itu. Konsepnya menarik juga bagiku...
     autoDuration: 0
   endingSceneName: storyDay2Scene
 --- !u!4 &1751099998
