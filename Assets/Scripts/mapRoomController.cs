@@ -74,6 +74,7 @@ public class mapRoomController : MonoBehaviour
 
         dialogueManager.Instance.startDialogue(outroRoomDialogue, freezePlayer: true, () =>
         {
+            nioraPersist.nextSpawnPointName = "";
             if (fadeController.Instance != null)
                 fadeController.Instance.fadeToScene(endingSceneName);
             else

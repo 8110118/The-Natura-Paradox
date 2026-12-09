@@ -21,15 +21,13 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: -5523515093319495436, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
+      value: {fileID: -8434455955057780560, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
     - time: 0.1
-      value: {fileID: -368265996593536582, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
+      value: {fileID: -7281156388829427670, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
     - time: 0.2
-      value: {fileID: 9173232373526024782, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
+      value: {fileID: 4622846022103946473, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
     - time: 0.3
-      value: {fileID: -5934584388920565646, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
-    - time: 0.39000002
-      value: {fileID: -5934584388920565646, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
+      value: {fileID: -8434455955057780560, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
@@ -53,17 +51,16 @@ AnimationClip:
       isSerializeReferenceCurve: 0
       metaData: 0
     pptrCurveMapping:
-    - {fileID: -5523515093319495436, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
-    - {fileID: -368265996593536582, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
-    - {fileID: 9173232373526024782, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
-    - {fileID: -5934584388920565646, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
-    - {fileID: -5934584388920565646, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}
+    - {fileID: -8434455955057780560, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
+    - {fileID: -7281156388829427670, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
+    - {fileID: 4622846022103946473, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
+    - {fileID: -8434455955057780560, guid: 2587d80d4e0b9e844be7c7fb1f9ed7a3, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.4
+    m_StopTime: 0.31
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0

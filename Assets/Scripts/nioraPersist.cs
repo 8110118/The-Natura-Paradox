@@ -106,7 +106,15 @@ public class nioraPersist : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        if (string.IsNullOrEmpty(nextSpawnPointName)) return;
+        bool isStoryCutscene = scene.name == "storyDay1Scene" || scene.name == "storyDay2Scene";
+        
+        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        if (sr != null) sr.enabled = !isStoryCutscene;
+        
+        nioraMovement movement = GetComponent<nioraMovement>();
+        if (movement != null) movement.enabled = !isStoryCutscene;
+        
+        if (isStoryCutscene || string.IsNullOrEmpty(nextSpawnPointName)) return;
         
         GameObject spawnPoint = GameObject.Find(nextSpawnPointName);
         if (nextSpawnPointName != null)
