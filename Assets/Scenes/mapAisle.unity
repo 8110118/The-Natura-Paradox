@@ -2454,43 +2454,43 @@ MonoBehaviour:
   walkingToLiftDialogue:
   - speakerName: Niora
     sentence: "Sudah sangat lama diriku tinggal sendiri di tempat ini\u2026"
-    autoDuration: 0
+    autoDuration: 5
   - speakerName: Niora
     sentence: "Aku sampai lupa siapa orang terakhir di sini\u2026"
-    autoDuration: 0
+    autoDuration: 4
   - speakerName: Niora
     sentence: "Seakan-akan rasanya aku ditinggalkan sendirian oleh kehidupan di gedung ini\u2026"
-    autoDuration: 0
+    autoDuration: 5.5
   goingUpDialogue:
   - speakerName: Niora
     sentence: "Empat tahun mereka menelantarkan kita\u2026"
-    autoDuration: 0
+    autoDuration: 4
   - speakerName: Niora
     sentence: Dan beginilah jadinya.
-    autoDuration: 0
+    autoDuration: 3
   - speakerName: Niora
     sentence: Bantuan yang datang pun terasa setengah-setengah.
-    autoDuration: 0
+    autoDuration: 4
   - speakerName: Niora
     sentence: Apakah penghangusan pemukiman di Neiharxa masih berlangsung?
-    autoDuration: 0
+    autoDuration: 5
   allOxygenCollectedDialogue:
   - speakerName: Niora
     sentence: Sampai kapan aku akan terus menyelamatkan orang dengan cara ini?
-    autoDuration: 0
+    autoDuration: 5
   goingDownDialogue:
   - speakerName: Niora
     sentence: "\u2026"
-    autoDuration: 0
+    autoDuration: 2.5
   - speakerName: Niora
     sentence: "Mengirimkan pasokan oksigen secara sukarela ke setiap orang di kota ini\u2026"
-    autoDuration: 0
+    autoDuration: 5
   - speakerName: Niora
     sentence: Apakah yang kulakukan itu memperpanjang penderitaan mereka?
-    autoDuration: 0
+    autoDuration: 5
   - speakerName: Niora
     sentence: Sudah bertahun-tahun aku melakukannya dan melihat beberapa yang kutolong pada akhirnya menghembuskan napas terakhirnya.
-    autoDuration: 0
+    autoDuration: 5
 --- !u!4 &1867079968
 Transform:
   m_ObjectHideFlags: 0

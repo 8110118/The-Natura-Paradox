@@ -21,18 +21,34 @@ public class mapRoomController : MonoBehaviour
         Instance = this;
     }
 
-    private void Start()
+private void Start()
     {
         bool hasAllOxygen = nioraPersist.Instance != null && nioraPersist.Instance.hasAllOxygen;
+        bool introDone = nioraPersist.Instance != null && nioraPersist.Instance.hasPlayedRoomIntro;
 
         if (!hasAllOxygen)
         {
-            // KUNJUNGAN PERTAMA: Awal Hari 1 di kamar
-            StartCoroutine(StartMorningRoutine());
+            if (!introDone)
+            {
+                // KUNJUNGAN PERTAMA: Awal Hari 1 di kamar
+                if (nioraPersist.Instance != null) nioraPersist.Instance.hasPlayedRoomIntro = true;
+                StartCoroutine(StartMorningRoutine());
+            }
+            else
+            {
+                // KEMBALI KE KAMAR SEBELUM 4 OKSIGEN TERKUMPUL: Jangan ulang dialog awal
+                if (dialogueManager.Instance != null)
+                    dialogueManager.Instance.setPlayerMovement(true);
+
+                if (nioraPersist.Instance != null && nioraPersist.Instance.hasMask)
+                    objectiveManager.Instance.setObjective("Keluar dari kamar apartemen.");
+                else
+                    objectiveManager.Instance.setObjective("Pakai masker dari box besi.");
+            }
         }
         else
         {
-            // KUNJUNGAN KEDUA: Pulang dari atap membawa 4 oksigen
+            // KUNJUNGAN SETELAH MENGUMPULKAN 4 OKSIGEN
             objectiveManager.Instance.setObjective("isi penyimpanan dengan Oksigen.");
         }
     }

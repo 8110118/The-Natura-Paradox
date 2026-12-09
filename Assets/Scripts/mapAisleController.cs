@@ -30,15 +30,31 @@ public class MapAisleDay1Controller : MonoBehaviour
 
     private void Start()
     {
-        // Setelah pindah scene, Niora freeze dan muncul objektif awal
-        dialogueManager.Instance.setPlayerMovement(false);
-        objectiveManager.Instance.setObjective("Pergi ke Mast Climber.");
+        bool aisleIntroDone = nioraPersist.Instance != null && nioraPersist.Instance.hasPlayedAisleIntro;
 
-        dialogueManager.Instance.startDialogue(enterAisleDialogue, freezePlayer: true, () =>
+        if (!aisleIntroDone)
         {
-            // Niora unfreeze, sembari Niora berjalan muncul dialog otomatis (autoDuration > 0)
-            dialogueManager.Instance.startDialogue(walkingToLiftDialogue, freezePlayer: false);
-        });
+            if (nioraPersist.Instance != null) nioraPersist.Instance.hasPlayedAisleIntro = true;
+
+            // Kunjungan pertama ke lorong: Niora freeze dan dialog awal diputar
+            dialogueManager.Instance.setPlayerMovement(false);
+            objectiveManager.Instance.setObjective("Pergi ke Mast Climber.");
+
+            dialogueManager.Instance.startDialogue(enterAisleDialogue, freezePlayer: true, () =>
+            {
+                // Niora unfreeze, sembari Niora berjalan muncul dialog otomatis (autoDuration > 0)
+                dialogueManager.Instance.startDialogue(walkingToLiftDialogue, freezePlayer: false);
+            });
+        }
+        else
+        {
+            // Kunjungan ulang (mapAisle > mapRoom > mapAisle): Langsung bisa bergerak tanpa dialog ulang
+            dialogueManager.Instance.setPlayerMovement(true);
+            if (nioraPersist.Instance.hasAllOxygen)
+                objectiveManager.Instance.setObjective("Kembali ke kamar.");
+            else
+                objectiveManager.Instance.setObjective("Pergi ke Mast Climber.");
+        }
     }
 
     // Dipanggil saat Niora masuk ke dalam area trigger Mast Climber (di bawah)

@@ -9,6 +9,8 @@ public class nioraPersist : MonoBehaviour
     public static string nextSpawnPointName = "";
 
     public bool hasMask = false;
+    public bool hasPlayedRoomIntro = false;
+    public bool hasPlayedAisleIntro = false;
     [SerializeField] private RuntimeAnimatorController maskedAnimatorController;
     private Animator animator;
 
@@ -31,7 +33,7 @@ public class nioraPersist : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         animator = GetComponent<Animator>();
     }
-
+    
     private void OnEnable()
     {
         SceneManager.sceneLoaded += OnSceneLoaded;
