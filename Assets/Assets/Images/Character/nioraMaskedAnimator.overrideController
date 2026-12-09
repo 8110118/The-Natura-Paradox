@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: nioraMaskedAnimator
+  m_Controller: {fileID: 9100000, guid: 83ade447e4a40664da0ebd12a623b937, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -4240339622353887266, guid: 4935380fb41ccb84e967bfff8d4ebd04, type: 3}
+    m_OverrideClip: {fileID: -4240339622353887266, guid: 75b90cd0306810d45a641361a387d17e, type: 3}
+  - m_OriginalClip: {fileID: 7400000, guid: ba89d788c76d6254c83f36b35c93bb7a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3193ebc129c27b0468b48fb41b31d4f4, type: 2}
+  - m_OriginalClip: {fileID: 4967133547499928299, guid: 9a42e2a490da5e447bfc07def2caa0aa, type: 3}
+    m_OverrideClip: {fileID: 4967133547499928299, guid: c0bc09c75cb43564580b37cfd27242c9, type: 3}

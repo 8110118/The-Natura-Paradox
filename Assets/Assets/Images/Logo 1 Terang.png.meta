@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: ff562ea69e0d1b047b62e739664fbb28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 30751979925558002
+    second: Logo 1 Terang_0
+  - first:
+      213: -3052580755851895980
+    second: Logo 1 Terang_1
+  - first:
+      213: 8789459565025660615
+    second: Logo 1 Terang_2
+  - first:
+      213: -5669862523503997963
+    second: Logo 1 Terang_3
+  - first:
+      213: 4150083797776488805
+    second: Logo 1 Terang_4
+  - first:
+      213: -252295130385275764
+    second: Logo 1 Terang_5
+  - first:
+      213: 2423207576935901421
+    second: Logo 1 Terang_6
+  - first:
+      213: -4421477663597375705
+    second: Logo 1 Terang_7
+  - first:
+      213: -6428063161259755448
+    second: Logo 1 Terang_8
+  - first:
+      213: -2266078366247498717
+    second: Logo 1 Terang_9
+  - first:
+      213: 2581026292891596700
+    second: Logo 1 Terang_10
+  - first:
+      213: 2780764810702148782
+    second: Logo 1 Terang_11
+  - first:
+      213: 7340720248363686767
+    second: Logo 1 Terang_12
+  - first:
+      213: 5912057408410550719
+    second: Logo 1 Terang_13
+  - first:
+      213: 1796877228224706033
+    second: Logo 1 Terang_14
+  - first:
+      213: 6733949887633469055
+    second: Logo 1 Terang_15
+  - first:
+      213: -6410454172600401357
+    second: Logo 1 Terang_16
+  - first:
+      213: 6794708581584174845
+    second: Logo 1 Terang_17
+  - first:
+      213: 8668352322846377754
+    second: Logo 1 Terang_18
+  - first:
+      213: -280543338082199069
+    second: Logo 1 Terang_19
+  - first:
+      213: 4117817365114933387
+    second: Logo 1 Terang_20
+  - first:
+      213: -1561918415062391769
+    second: Logo 1 Terang_21
+  - first:
+      213: 7068499163450651345
+    second: Logo 1 Terang_22
+  - first:
+      213: 1582217450825600888
+    second: Logo 1 Terang_23
+  - first:
+      213: -2049296059064076277
+    second: Logo 1 Terang_24
+  - first:
+      213: -4343231498945199938
+    second: Logo 1 Terang_25
+  - first:
+      213: 8058875667365701419
+    second: Logo 1 Terang_26
+  - first:
+      213: -6095982405319927654
+    second: Logo 1 Terang_27
+  - first:
+      213: -1271864267655114738
+    second: Logo 1 Terang_28
+  - first:
+      213: 4847320787018445784
+    second: Logo 1 Terang_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logo 1 Terang_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 445
+        width: 22
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f25a9743c04d6000800000000000000
+      internalID: 30751979925558002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 260
+        width: 198
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b114fc9fd03a5d0800000000000000
+      internalID: -3052580755851895980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 224
+        width: 391
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce8305e7ee6af970800000000000000
+      internalID: 8789459565025660615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 278
+        width: 193
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb8e39331a9051b0800000000000000
+      internalID: -5669862523503997963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_4
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 256
+        width: 78
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569529ad93f089930800000000000000
+      internalID: 4150083797776488805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_5
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 219
+        width: 183
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8423d66aeaaf7cf0800000000000000
+      internalID: -252295130385275764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_6
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 248
+        width: 181
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8ac48d376f0a120800000000000000
+      internalID: 2423207576935901421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_7
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 621
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f44fead71c3a2c0800000000000000
+      internalID: -4421477663597375705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 226
+        width: 203
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8487657bc9eeac6a0800000000000000
+      internalID: -6428063161259755448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_9
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 224
+        width: 22
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cce9a6bb54d80e0800000000000000
+      internalID: -2266078366247498717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_10
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 226
+        width: 23
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c973fbf0db5a1d320800000000000000
+      internalID: 2581026292891596700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_11
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 277
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4dec9bcd2479620800000000000000
+      internalID: 2780764810702148782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_12
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 222
+        width: 23
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b1c3f4c2a7fd560800000000000000
+      internalID: 7340720248363686767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_13
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 219
+        width: 125
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb10708b3e8db0250800000000000000
+      internalID: 5912057408410550719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_14
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 226
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5725d915acfe810800000000000000
+      internalID: 1796877228224706033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_15
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 226
+        width: 170
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eacabaebbc37d50800000000000000
+      internalID: 6733949887633469055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_16
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 221
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3328b31e4ed7907a0800000000000000
+      internalID: -6410454172600401357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_17
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe7f9d7477ab4e50800000000000000
+      internalID: 6794708581584174845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_18
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 0
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17c03fb28c2c4870800000000000000
+      internalID: 8668352322846377754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_19
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e91285025f4b1cf0800000000000000
+      internalID: -280543338082199069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_20
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 14
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b805c91931d652930800000000000000
+      internalID: 4117817365114933387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_21
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724a0161a73f25ae0800000000000000
+      internalID: -1561918415062391769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_22
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 0
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d23f94e98a581260800000000000000
+      internalID: 7068499163450651345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_23
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 0
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f42e9736a25f510800000000000000
+      internalID: 1582217450825600888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_24
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 0
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08b0e787107f83e0800000000000000
+      internalID: -2049296059064076277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_25
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 0
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0851096fdb9b3c0800000000000000
+      internalID: -4343231498945199938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_26
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 0
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b272f52c8b0e6df60800000000000000
+      internalID: 8058875667365701419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_27
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 0
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98dfdddc48b66ba0800000000000000
+      internalID: -6095982405319927654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_28
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 0
+        width: 64
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0097ebef2e695ee0800000000000000
+      internalID: -1271864267655114738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo 1 Terang_29
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3f996d294254340800000000000000
+      internalID: 4847320787018445784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Logo 1 Terang_0: 30751979925558002
+      Logo 1 Terang_1: -3052580755851895980
+      Logo 1 Terang_10: 2581026292891596700
+      Logo 1 Terang_11: 2780764810702148782
+      Logo 1 Terang_12: 7340720248363686767
+      Logo 1 Terang_13: 5912057408410550719
+      Logo 1 Terang_14: 1796877228224706033
+      Logo 1 Terang_15: 6733949887633469055
+      Logo 1 Terang_16: -6410454172600401357
+      Logo 1 Terang_17: 6794708581584174845
+      Logo 1 Terang_18: 8668352322846377754
+      Logo 1 Terang_19: -280543338082199069
+      Logo 1 Terang_2: 8789459565025660615
+      Logo 1 Terang_20: 4117817365114933387
+      Logo 1 Terang_21: -1561918415062391769
+      Logo 1 Terang_22: 7068499163450651345
+      Logo 1 Terang_23: 1582217450825600888
+      Logo 1 Terang_24: -2049296059064076277
+      Logo 1 Terang_25: -4343231498945199938
+      Logo 1 Terang_26: 8058875667365701419
+      Logo 1 Terang_27: -6095982405319927654
+      Logo 1 Terang_28: -1271864267655114738
+      Logo 1 Terang_29: 4847320787018445784
+      Logo 1 Terang_3: -5669862523503997963
+      Logo 1 Terang_4: 4150083797776488805
+      Logo 1 Terang_5: -252295130385275764
+      Logo 1 Terang_6: 2423207576935901421
+      Logo 1 Terang_7: -4421477663597375705
+      Logo 1 Terang_8: -6428063161259755448
+      Logo 1 Terang_9: -2266078366247498717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
